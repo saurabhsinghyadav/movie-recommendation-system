@@ -1,0 +1,23 @@
+[project]
+name = "movie-recommendation-system"
+version = "1.0.0"
+description = "Streamlit Movie Recommendation System using Content-Based Filtering"
+authors = [{ name = "Saurabh Singh Yadav" }]
+readme = "README.md"
+
+requires-python = ">=3.11"
+
+dependencies = [
+    "nltk",
+    "streamlit",
+    "pandas",
+    "requests",
+    "scikit-learn"
+]
+
+[dependency-groups]
+dev = []
+
+# ✅ Important for your local/project-only setup
+[tool.uv]
+link-mode = "copy"

@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+movies-recommender-system.ipynb
+
+# Data
+movies.pkl
+movies_dict.pkl
+similarity.pkl
+
+# UV
+uv.exe
+
+# Environments
+.venv
+
+# Visual Studio Code
+.vscode/
+
+# Ruff stuff:
+.ruff_cache/
